@@ -917,10 +917,10 @@ class TheoreticalTestRisk:
         colors = plt.cm.viridis(np.linspace(0, 0.8, len(self.LAMBDA_LIST)))
         if self.TPA:
             ratio_list = 3 ** self.N_QUBITS / np.array(self.n_train_list)
-            xlabel_str = f'$3^{{{self.N_QUBITS}}}/N_{{tr}}$'
+            xlabel_str = f'$\\tilde\gamma = 3^{{{self.N_QUBITS}}}/N_{{tr}}$'
         else:
             ratio_list = 4 ** self.N_QUBITS / np.array(self.n_train_list)
-            xlabel_str = f'$4^{{{self.N_QUBITS}}}/N_{{tr}}$'
+            xlabel_str = f'$\\tilde\gamma = 4^{{{self.N_QUBITS}}}/N_{{tr}}$'
 
         for i, lambda_val in enumerate(self.LAMBDA_LIST):
             plt.plot(ratio_list, self.effective_DOF_list[i], label=f'λ = {lambda_val:.0e}', color=colors[i])
